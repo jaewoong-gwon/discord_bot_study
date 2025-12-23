@@ -1,0 +1,17 @@
+[tool.black]
+line-length = 100
+target-version = ['py312']
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E: 코드 스타일 에러
+# F: 논리/버그 확인
+select = ["E", "F"]
+ignore = ["E501"]

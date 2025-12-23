@@ -1,0 +1,22 @@
+# Python basics
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+.env
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
